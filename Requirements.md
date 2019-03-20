@@ -1,4 +1,4 @@
-* [Visual Studio](https://visualstudio.microsoft.com/vs/)
+* [Visual Studio](https://visualstudio.microsoft.com/xamarin/)
 ## Android
 Minimum API level 16 for the following Core's:
 * barcode
