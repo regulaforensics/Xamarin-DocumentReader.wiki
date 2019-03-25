@@ -2,7 +2,7 @@ The **DocumentReader** initialization **works** fully **offline**. It simply use
 
 ## Android
 ```csharp
-public class MainActivity : DocumentReader.IDocumentReaderCompletion
+public class MainActivity : DocumentReader.IDocumentReaderInitCompletion
 {
     protected void initReader()
     {
