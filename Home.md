@@ -4,3 +4,25 @@ If you have any questions, feel free to [contact us](mailto:support@regulaforens
 
 # Content
 * [Requirements](wiki/Requirements)
+* [How to build demo application](wiki/How-to-build-demo-application)
+* [Core](wiki/Core)
+* [Scenarios](wiki/Scenarios)
+* [How to add DocumentReader to your project](wiki/How-to-add-DocumentReader-to-your-project)  
+* [Database](wiki/Database)  
+* [Initialization](wiki/Initialization)  
+* [Permissions](wiki/Permissions)  
+* [Available Scenarios](wiki/Available-scenarios)    
+* [Show Scanner](wiki/Show-scanner)  
+* [Recognize image](wiki/Recognize-image)  
+* [Custom settings](wiki/Custom-settings)  
+* [Handle scan results](wiki/Handle-scan-results)
+* [Localization](wiki/Localization)
+
+Reference:
+* Enumerations
+  * [FieldType description](wiki/FieldType-description)
+  * [GraphicFieldType description](wiki/GraphicFieldType-description)
+  * [BarcodeType description](wiki/BarcodeType-description)
+  * [CameraFrameShapeType description](wiki/CameraFrameShapeType-description)
+  * [DocReaderOrientation description](wiki/DocReaderOrientation-description)
+  * DocReaderFrame description
