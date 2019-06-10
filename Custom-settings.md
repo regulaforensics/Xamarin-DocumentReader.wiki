@@ -555,6 +555,8 @@ Defines orientation of activities by using one of [`DocReaderOrientation`](DocRe
 docReaderInstance.Functionality.Orientation = DocReaderOrientation.Portrait
 ```
 
+**Note**: Make sure that selected orientation corresponds to your application’s orientation. Otherwise, it may lead to unexpected behaviour.
+
 ### Video settings
 Set the frame resolution. Use on of [`AVCaptureSession`](https://developer.xamarin.com/api/type/MonoMac.AVFoundation.AVCaptureSession/#Public_Properties) members:
 ```csharp
